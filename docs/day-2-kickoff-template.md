@@ -17,6 +17,13 @@ Day 2 只聚焦三件事：
 - `unity-implementation-tasks-v1.md`
 - `unity-code-skeleton-v1.md`
 
+## 2.1 今日對應實作檔案
+
+- `Assets/_Project/Scripts/Gameplay/PlayerStats.cs`
+- `Assets/_Project/Scripts/Gameplay/PlayerController.cs`
+- `Assets/_Project/Scripts/Data/PlayerInputProvider.cs`
+- `docs/day-2-unity-editor-steps.md`
+
 ## 3. 開工前檢查（Start Gate）
 
 - [ ] Day 1 DoD 全數達成

@@ -17,6 +17,14 @@ Day 3 只做戰鬥主軸三件事：
 - `unity-implementation-tasks-v1.md`
 - `unity-code-skeleton-v1.md`
 
+## 2.1 今日對應實作檔案
+
+- `Assets/_Project/Scripts/Gameplay/IDamageable.cs`
+- `Assets/_Project/Scripts/Gameplay/EnemyController.cs`
+- `Assets/_Project/Scripts/Gameplay/AutoAttackController.cs`
+- `Assets/_Project/Scripts/Gameplay/ProjectileController.cs`
+- `docs/day-3-unity-editor-steps.md`
+
 ## 3. 開工前檢查（Start Gate）
 
 - [ ] Day 2 驗收全數通過
